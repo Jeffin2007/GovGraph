@@ -1,0 +1,1088 @@
+{
+  "version": 2,
+  "seededAt": "2026-11-23T00:00:00.000Z",
+  "users": [
+    {
+      "id": "usr-admin-01",
+      "email": "elena.vance@civicverify.gov",
+      "name": "Elena Vance",
+      "department": "Verification Policy & Governance",
+      "badgeId": "GOV-ADM-104",
+      "role": "admin",
+      "active": true,
+      "passwordHash": "a1b2c3d4e5f60718:e6039e9824f7573396b71cb91c65c495c8ed1bc127ed571cafe44bb24aa5a207",
+      "createdAt": "2026-01-15T08:00:00.000Z"
+    },
+    {
+      "id": "usr-senior-01",
+      "email": "marcus.chen@civicverify.gov",
+      "name": "Marcus Chen",
+      "department": "Public Benefits Adjudication",
+      "badgeId": "GOV-SNR-219",
+      "role": "senior_officer",
+      "active": true,
+      "passwordHash": "b2c3d4e5f6071829:0bcea8c5506c59954c6c0aaeaa34555fbd31b4f2fd5f21f9ab13c90b2c02ed3b",
+      "createdAt": "2026-02-10T08:30:00.000Z"
+    },
+    {
+      "id": "usr-officer-01",
+      "email": "priya.nair@civicverify.gov",
+      "name": "Priya Nair",
+      "department": "Ration & Housing Verification Unit",
+      "badgeId": "GOV-OFF-342",
+      "role": "officer",
+      "active": true,
+      "passwordHash": "c3d4e5f60718293a:7c134dedc736f09e85c702f368d908c317e22da097b9351a0ada205cb64d9ff1",
+      "createdAt": "2026-03-04T09:15:00.000Z"
+    },
+    {
+      "id": "usr-auditor-01",
+      "email": "david.okafor@civicverify.gov",
+      "name": "David Okafor",
+      "department": "Office of the Inspector General",
+      "badgeId": "GOV-AUD-408",
+      "role": "auditor",
+      "active": true,
+      "passwordHash": "d4e5f60718293a4b:392d0cfbf4f932013121a4c95b426bdcf383f5a7004560142e002bf49ecd336c",
+      "createdAt": "2026-04-20T10:00:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-035",
+      "caseNumber": "GG-2026-1035",
+      "applicantName": "Ethan Kerr",
+      "normalizedName": "ethan kerr",
+      "nationalIdMasked": "XXXX-XXXX-3795",
+      "nationalIdHash": "22127aa6609b31b8",
+      "dateOfBirth": "1965-11-09",
+      "primaryAddress": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+      "declaredAnnualIncome": 244000,
+      "declaredHouseholdSize": 3,
+      "serviceType": "ration_card",
+      "district": "Northbridge Ward",
+      "status": "in_review",
+      "assignedOfficerId": "usr-senior-01",
+      "assignedOfficerName": "Marcus Chen",
+      "submittedAt": "2026-11-15T09:58:00.000Z",
+      "updatedAt": "2026-11-15T09:58:00.000Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-app-035-appform",
+      "applicationId": "app-035",
+      "fileName": "GG-2026-1035_Application_Form.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 184200,
+      "documentType": "application_form",
+      "classificationConfidence": 0.97,
+      "processingStatus": "verified",
+      "pageCount": 2,
+      "issuedDate": "2026-11-15",
+      "issuingAuthority": "Civic Benefits Intake Portal",
+      "rawText": "OFFICIAL RECORD — CIVIC BENEFITS INTAKE PORTAL\nDocument Type: APPLICATION FORM\nCase Reference: GG-2026-1035\nIssued Date: 2026-11-15\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134\n\n--- PAGE 2 ---\nSECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: ₹2,44,000\nRecorded Household Size: 3 members\nRegistered Family Members: Maya Rao (Spouse), Owen Kerr (Dependent Child)",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "content": "OFFICIAL RECORD — CIVIC BENEFITS INTAKE PORTAL\nDocument Type: APPLICATION FORM\nCase Reference: GG-2026-1035\nIssued Date: 2026-11-15\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134"
+        },
+        {
+          "pageNumber": 2,
+          "content": "SECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: ₹2,44,000\nRecorded Household Size: 3 members\nRegistered Family Members: Maya Rao (Spouse), Owen Kerr (Dependent Child)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fact-doc-app-035-appform-full_name",
+          "documentId": "doc-app-035-appform",
+          "applicationId": "app-035",
+          "fieldName": "full_name",
+          "rawValue": "Ethan Kerr",
+          "normalizedValue": "ethan kerr",
+          "pageNumber": 1,
+          "confidence": 0.98,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Full Name: Ethan Kerr",
+          "issuedDate": "2026-11-15"
+        },
+        {
+          "id": "fact-doc-app-035-appform-date_of_birth",
+          "documentId": "doc-app-035-appform",
+          "applicationId": "app-035",
+          "fieldName": "date_of_birth",
+          "rawValue": "1965-11-09",
+          "normalizedValue": "1965-11-09",
+          "pageNumber": 1,
+          "confidence": 0.99,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Date of Birth: 1965-11-09",
+          "issuedDate": "2026-11-15"
+        },
+        {
+          "id": "fact-doc-app-035-appform-address",
+          "documentId": "doc-app-035-appform",
+          "applicationId": "app-035",
+          "fieldName": "address",
+          "rawValue": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "normalizedValue": "264 harbor terrace road northbridge ward 560134",
+          "pageNumber": 1,
+          "confidence": 0.95,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Residential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "issuedDate": "2026-11-15"
+        },
+        {
+          "id": "fact-doc-app-035-appform-annual_income",
+          "documentId": "doc-app-035-appform",
+          "applicationId": "app-035",
+          "fieldName": "annual_income",
+          "rawValue": "₹2,44,000",
+          "normalizedValue": "244000",
+          "pageNumber": 2,
+          "confidence": 0.97,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Verified Annual Income: ₹2,44,000",
+          "issuedDate": "2026-11-15"
+        },
+        {
+          "id": "fact-doc-app-035-appform-household_size",
+          "documentId": "doc-app-035-appform",
+          "applicationId": "app-035",
+          "fieldName": "household_size",
+          "rawValue": "3 members",
+          "normalizedValue": "3",
+          "pageNumber": 2,
+          "confidence": 0.96,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Recorded Household Size: 3 members",
+          "issuedDate": "2026-11-15"
+        }
+      ],
+      "familyMembers": [
+        {
+          "name": "Maya Rao",
+          "normalizedName": "maya rao",
+          "relationship": "Spouse",
+          "dob": "1968-04-14"
+        },
+        {
+          "name": "Owen Kerr",
+          "normalizedName": "owen kerr",
+          "relationship": "Dependent Child",
+          "dob": "2015-08-22"
+        }
+      ],
+      "uploadedBy": "Marcus Chen",
+      "uploadedAt": "2026-11-15T09:58:00.000Z",
+      "ocrEngine": "Structured Text + PDF Parser"
+    },
+    {
+      "id": "doc-app-035-idcard",
+      "applicationId": "app-035",
+      "fileName": "GG-2026-1035_National_ID_Card.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 184200,
+      "documentType": "identity_card",
+      "classificationConfidence": 0.97,
+      "processingStatus": "verified",
+      "pageCount": 2,
+      "issuedDate": "2025-05-12",
+      "expiryDate": "2035-05-12",
+      "issuingAuthority": "National Civil Identity Registry",
+      "rawText": "OFFICIAL RECORD — NATIONAL CIVIL IDENTITY REGISTRY\nDocument Type: IDENTITY CARD\nCase Reference: GG-2026-1035\nIssued Date: 2025-05-12 | Valid Until: 2035-05-12\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134\n\n--- PAGE 2 ---\nSECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: Not Recorded",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "content": "OFFICIAL RECORD — NATIONAL CIVIL IDENTITY REGISTRY\nDocument Type: IDENTITY CARD\nCase Reference: GG-2026-1035\nIssued Date: 2025-05-12 | Valid Until: 2035-05-12\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134"
+        },
+        {
+          "pageNumber": 2,
+          "content": "SECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: Not Recorded"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fact-doc-app-035-idcard-full_name",
+          "documentId": "doc-app-035-idcard",
+          "applicationId": "app-035",
+          "fieldName": "full_name",
+          "rawValue": "Ethan Kerr",
+          "normalizedValue": "ethan kerr",
+          "pageNumber": 1,
+          "confidence": 0.98,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Full Name: Ethan Kerr",
+          "issuedDate": "2025-05-12"
+        },
+        {
+          "id": "fact-doc-app-035-idcard-date_of_birth",
+          "documentId": "doc-app-035-idcard",
+          "applicationId": "app-035",
+          "fieldName": "date_of_birth",
+          "rawValue": "1965-11-09",
+          "normalizedValue": "1965-11-09",
+          "pageNumber": 1,
+          "confidence": 0.99,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Date of Birth: 1965-11-09",
+          "issuedDate": "2025-05-12"
+        },
+        {
+          "id": "fact-doc-app-035-idcard-address",
+          "documentId": "doc-app-035-idcard",
+          "applicationId": "app-035",
+          "fieldName": "address",
+          "rawValue": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "normalizedValue": "264 harbor terrace road northbridge ward 560134",
+          "pageNumber": 1,
+          "confidence": 0.95,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Residential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "issuedDate": "2025-05-12"
+        }
+      ],
+      "uploadedBy": "Marcus Chen",
+      "uploadedAt": "2026-11-15T09:58:00.000Z",
+      "ocrEngine": "Structured Text + PDF Parser"
+    },
+    {
+      "id": "doc-app-035-income",
+      "applicationId": "app-035",
+      "fileName": "GG-2026-1035_Income_Certificate.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 184200,
+      "documentType": "income_certificate",
+      "classificationConfidence": 0.97,
+      "processingStatus": "verified",
+      "pageCount": 2,
+      "issuedDate": "2026-09-18",
+      "expiryDate": "2027-09-18",
+      "issuingAuthority": "Municipal Revenue & Taxation Office",
+      "rawText": "OFFICIAL RECORD — MUNICIPAL REVENUE & TAXATION OFFICE\nDocument Type: INCOME CERTIFICATE\nCase Reference: GG-2026-1035\nIssued Date: 2026-09-18 | Valid Until: 2027-09-18\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134\n\n--- PAGE 2 ---\nSECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: ₹2,44,000\nRecorded Household Size: Not Recorded",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "content": "OFFICIAL RECORD — MUNICIPAL REVENUE & TAXATION OFFICE\nDocument Type: INCOME CERTIFICATE\nCase Reference: GG-2026-1035\nIssued Date: 2026-09-18 | Valid Until: 2027-09-18\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134"
+        },
+        {
+          "pageNumber": 2,
+          "content": "SECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: ₹2,44,000\nRecorded Household Size: Not Recorded"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fact-doc-app-035-income-full_name",
+          "documentId": "doc-app-035-income",
+          "applicationId": "app-035",
+          "fieldName": "full_name",
+          "rawValue": "Ethan Kerr",
+          "normalizedValue": "ethan kerr",
+          "pageNumber": 1,
+          "confidence": 0.98,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Full Name: Ethan Kerr",
+          "issuedDate": "2026-09-18"
+        },
+        {
+          "id": "fact-doc-app-035-income-date_of_birth",
+          "documentId": "doc-app-035-income",
+          "applicationId": "app-035",
+          "fieldName": "date_of_birth",
+          "rawValue": "1965-11-09",
+          "normalizedValue": "1965-11-09",
+          "pageNumber": 1,
+          "confidence": 0.99,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Date of Birth: 1965-11-09",
+          "issuedDate": "2026-09-18"
+        },
+        {
+          "id": "fact-doc-app-035-income-address",
+          "documentId": "doc-app-035-income",
+          "applicationId": "app-035",
+          "fieldName": "address",
+          "rawValue": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "normalizedValue": "264 harbor terrace road northbridge ward 560134",
+          "pageNumber": 1,
+          "confidence": 0.95,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Residential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "issuedDate": "2026-09-18"
+        },
+        {
+          "id": "fact-doc-app-035-income-annual_income",
+          "documentId": "doc-app-035-income",
+          "applicationId": "app-035",
+          "fieldName": "annual_income",
+          "rawValue": "₹2,44,000",
+          "normalizedValue": "244000",
+          "pageNumber": 2,
+          "confidence": 0.97,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Verified Annual Income: ₹2,44,000",
+          "issuedDate": "2026-09-18"
+        }
+      ],
+      "uploadedBy": "Marcus Chen",
+      "uploadedAt": "2026-11-15T09:58:00.000Z",
+      "ocrEngine": "Structured Text + PDF Parser"
+    },
+    {
+      "id": "doc-app-035-residence",
+      "applicationId": "app-035",
+      "fileName": "GG-2026-1035_Residence_Proof.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 184200,
+      "documentType": "residence_proof",
+      "classificationConfidence": 0.97,
+      "processingStatus": "verified",
+      "pageCount": 2,
+      "issuedDate": "2026-10-08",
+      "expiryDate": "2027-10-08",
+      "issuingAuthority": "Municipal Utility & Residency Bureau",
+      "rawText": "OFFICIAL RECORD — MUNICIPAL UTILITY & RESIDENCY BUREAU\nDocument Type: RESIDENCE PROOF\nCase Reference: GG-2026-1035\nIssued Date: 2026-10-08 | Valid Until: 2027-10-08\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134\n\n--- PAGE 2 ---\nSECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: Not Recorded",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "content": "OFFICIAL RECORD — MUNICIPAL UTILITY & RESIDENCY BUREAU\nDocument Type: RESIDENCE PROOF\nCase Reference: GG-2026-1035\nIssued Date: 2026-10-08 | Valid Until: 2027-10-08\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134"
+        },
+        {
+          "pageNumber": 2,
+          "content": "SECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: Not Recorded"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fact-doc-app-035-residence-full_name",
+          "documentId": "doc-app-035-residence",
+          "applicationId": "app-035",
+          "fieldName": "full_name",
+          "rawValue": "Ethan Kerr",
+          "normalizedValue": "ethan kerr",
+          "pageNumber": 1,
+          "confidence": 0.98,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Full Name: Ethan Kerr",
+          "issuedDate": "2026-10-08"
+        },
+        {
+          "id": "fact-doc-app-035-residence-date_of_birth",
+          "documentId": "doc-app-035-residence",
+          "applicationId": "app-035",
+          "fieldName": "date_of_birth",
+          "rawValue": "1965-11-09",
+          "normalizedValue": "1965-11-09",
+          "pageNumber": 1,
+          "confidence": 0.99,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Date of Birth: 1965-11-09",
+          "issuedDate": "2026-10-08"
+        },
+        {
+          "id": "fact-doc-app-035-residence-address",
+          "documentId": "doc-app-035-residence",
+          "applicationId": "app-035",
+          "fieldName": "address",
+          "rawValue": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "normalizedValue": "264 harbor terrace road northbridge ward 560134",
+          "pageNumber": 1,
+          "confidence": 0.95,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Residential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "issuedDate": "2026-10-08"
+        }
+      ],
+      "uploadedBy": "Marcus Chen",
+      "uploadedAt": "2026-11-15T09:58:00.000Z",
+      "ocrEngine": "Structured Text + PDF Parser"
+    },
+    {
+      "id": "doc-app-035-ration",
+      "applicationId": "app-035",
+      "fileName": "GG-2026-1035_Household_Ration_Card.pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 184200,
+      "documentType": "ration_card",
+      "classificationConfidence": 0.97,
+      "processingStatus": "verified",
+      "pageCount": 2,
+      "issuedDate": "2026-06-15",
+      "expiryDate": "2028-06-15",
+      "issuingAuthority": "Civil Supplies & Food Distribution Directorate",
+      "rawText": "OFFICIAL RECORD — CIVIL SUPPLIES & FOOD DISTRIBUTION DIRECTORATE\nDocument Type: RATION CARD\nCase Reference: GG-2026-1035\nIssued Date: 2026-06-15 | Valid Until: 2028-06-15\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134\n\n--- PAGE 2 ---\nSECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: 3 members\nRegistered Family Members: Maya Rao (Spouse), Owen Kerr (Dependent Child)",
+      "pages": [
+        {
+          "pageNumber": 1,
+          "content": "OFFICIAL RECORD — CIVIL SUPPLIES & FOOD DISTRIBUTION DIRECTORATE\nDocument Type: RATION CARD\nCase Reference: GG-2026-1035\nIssued Date: 2026-06-15 | Valid Until: 2028-06-15\nFull Name: Ethan Kerr\nDate of Birth: 1965-11-09\nNational ID: XXXX-XXXX-3795\nResidential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134"
+        },
+        {
+          "pageNumber": 2,
+          "content": "SECTION B — ECONOMIC & HOUSEHOLD VERIFICATION\nVerified Annual Income: Not Applicable\nRecorded Household Size: 3 members\nRegistered Family Members: Maya Rao (Spouse), Owen Kerr (Dependent Child)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "fact-doc-app-035-ration-full_name",
+          "documentId": "doc-app-035-ration",
+          "applicationId": "app-035",
+          "fieldName": "full_name",
+          "rawValue": "Ethan Kerr",
+          "normalizedValue": "ethan kerr",
+          "pageNumber": 1,
+          "confidence": 0.98,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Full Name: Ethan Kerr",
+          "issuedDate": "2026-06-15"
+        },
+        {
+          "id": "fact-doc-app-035-ration-date_of_birth",
+          "documentId": "doc-app-035-ration",
+          "applicationId": "app-035",
+          "fieldName": "date_of_birth",
+          "rawValue": "1965-11-09",
+          "normalizedValue": "1965-11-09",
+          "pageNumber": 1,
+          "confidence": 0.99,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Date of Birth: 1965-11-09",
+          "issuedDate": "2026-06-15"
+        },
+        {
+          "id": "fact-doc-app-035-ration-address",
+          "documentId": "doc-app-035-ration",
+          "applicationId": "app-035",
+          "fieldName": "address",
+          "rawValue": "264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "normalizedValue": "264 harbor terrace road northbridge ward 560134",
+          "pageNumber": 1,
+          "confidence": 0.95,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Residential Address: 264 Harbor Terrace Road, Northbridge Ward, 560134",
+          "issuedDate": "2026-06-15"
+        },
+        {
+          "id": "fact-doc-app-035-ration-household_size",
+          "documentId": "doc-app-035-ration",
+          "applicationId": "app-035",
+          "fieldName": "household_size",
+          "rawValue": "3 members",
+          "normalizedValue": "3",
+          "pageNumber": 2,
+          "confidence": 0.96,
+          "extractionMethod": "pymupdf_text",
+          "boundingSnippet": "Recorded Household Size: 3 members",
+          "issuedDate": "2026-06-15"
+        }
+      ],
+      "familyMembers": [
+        {
+          "name": "Maya Rao",
+          "normalizedName": "maya rao",
+          "relationship": "Spouse",
+          "dob": "1968-04-14"
+        },
+        {
+          "name": "Owen Kerr",
+          "normalizedName": "owen kerr",
+          "relationship": "Dependent Child",
+          "dob": "2015-08-22"
+        }
+      ],
+      "uploadedBy": "Marcus Chen",
+      "uploadedAt": "2026-11-15T09:58:00.000Z",
+      "ocrEngine": "Structured Text + PDF Parser"
+    }
+  ],
+  "discrepancies": [],
+  "multiAppFindings": [],
+  "rules": [
+    {
+      "id": "rule-name-01",
+      "code": "GG-ID-001",
+      "name": "Cross-Document Name Consistency",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "name_variation",
+      "severity": "medium",
+      "enabled": true,
+      "threshold": 0.85,
+      "description": "Flags applicant name spelling or surname divergences below 85% normalized token-sort similarity across submitted documents, while ignoring minor middle-initial expansions.",
+      "legalReference": "Civic Identity Verification Standard §4.2",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-dob-01",
+      "code": "GG-ID-002",
+      "name": "Immutable Date-of-Birth Match",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "dob_conflict",
+      "severity": "critical",
+      "enabled": true,
+      "threshold": 1,
+      "description": "Requires exact ISO date-of-birth agreement across National Identity Card, Application Form, and supporting civil records.",
+      "legalReference": "Civil Registry Integrity Directive §2.1",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-addr-01",
+      "code": "GG-RES-003",
+      "name": "Residential Address Consistency",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "address_inconsistency",
+      "severity": "medium",
+      "enabled": true,
+      "threshold": 0.72,
+      "description": "Detects conflicting residential addresses below 72% normalized address similarity unless supported by documented relocation continuity.",
+      "legalReference": "Municipal Residency Ordinance §11.4",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-inc-01",
+      "code": "GG-FIN-004",
+      "name": "Annual Household Income Reconciliation",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate"
+      ],
+      "discrepancyType": "income_mismatch",
+      "severity": "high",
+      "enabled": true,
+      "threshold": 15,
+      "description": "Flags income discrepancies exceeding 15% variance between application declarations, income certificates, and tax returns, distinguishing documented gradual annual wage increments.",
+      "legalReference": "Public Subsidy Means-Testing Act §8.3",
+      "updatedAt": "2026-10-05T11:30:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-fam-01",
+      "code": "GG-FAM-005",
+      "name": "Household Composition Reconciliation",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance"
+      ],
+      "discrepancyType": "family_composition_difference",
+      "severity": "high",
+      "enabled": true,
+      "threshold": 0,
+      "description": "Verifies that declared household headcount on the application matches the municipal ration card and residency dossier unless explained by a recent birth or marriage event.",
+      "legalReference": "Household Allocation Regulation §6.1",
+      "updatedAt": "2026-10-08T14:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-rel-01",
+      "code": "GG-FAM-006",
+      "name": "Family Relationship Graph Consistency",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension"
+      ],
+      "discrepancyType": "relationship_inconsistency",
+      "severity": "high",
+      "enabled": true,
+      "threshold": 1,
+      "description": "Detects conflicting kinship relationships assigned to the same named household member across different documents.",
+      "legalReference": "Dependent Eligibility Schedule §3.7",
+      "updatedAt": "2026-10-10T10:15:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-stale-01",
+      "code": "GG-TMP-007",
+      "name": "Certificate Recency & Expiry Check",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "outdated_record",
+      "severity": "medium",
+      "enabled": true,
+      "threshold": 365,
+      "maxAgeDays": 365,
+      "description": "Flags expired records or income/residency certificates older than 365 days at the time of officer verification.",
+      "legalReference": "Document Validity Schedule §5.0",
+      "updatedAt": "2026-10-12T16:20:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-temp-01",
+      "code": "GG-TMP-008",
+      "name": "Legitimate Temporal Change Tracking",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "temporal_change",
+      "severity": "low",
+      "enabled": true,
+      "threshold": 365,
+      "description": "Classifies documented life changes (relocation with lease proof, modest annual wage increments, marriage surname updates, newborn additions) as low-severity temporal transitions rather than contradictions.",
+      "legalReference": "Longitudinal Record Continuity Policy §9.2",
+      "updatedAt": "2026-10-14T08:45:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-miss-01",
+      "code": "GG-DOC-009",
+      "name": "Mandatory Statutory Dossier Completeness",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "missing_required_info",
+      "severity": "high",
+      "enabled": true,
+      "threshold": 1,
+      "description": "Checks that every application includes all required statutory documents and mandatory identity/address fields for its service category.",
+      "legalReference": "Administrative Completeness Rule §1.4",
+      "updatedAt": "2026-10-15T12:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "id": "rule-dup-01",
+      "code": "GG-ENT-010",
+      "name": "Non-Merging Duplicate Record Screening",
+      "serviceTypes": [
+        "ration_card",
+        "housing_assistance",
+        "social_pension",
+        "income_certificate",
+        "disability_benefit"
+      ],
+      "discrepancyType": "possible_duplicate",
+      "severity": "critical",
+      "enabled": true,
+      "threshold": 0.85,
+      "description": "Flags overlapping applicant identities across active applications (matching national ID hash or high name+DOB/address similarity) for manual officer review without automatically merging citizen profiles.",
+      "legalReference": "Duplicate Benefit Prevention Mandate §12.1",
+      "updatedAt": "2026-10-18T15:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    }
+  ],
+  "sourceAuthorityPolicies": [
+    {
+      "serviceType": "ration_card",
+      "label": "Ration Card & Food Subsidy",
+      "entries": [
+        {
+          "documentType": "identity_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 3650,
+          "amendable": true,
+          "authorityBasis": "National Civil Identity Registry (Primary Identity & DOB Authority)"
+        },
+        {
+          "documentType": "birth_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 36500,
+          "amendable": true,
+          "authorityBasis": "Municipal Civil Vital Statistics Registry (Primary Birth & Kinship Authority)"
+        },
+        {
+          "documentType": "ration_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 1095,
+          "amendable": true,
+          "authorityBasis": "Civil Supplies Directorate (Statutory Household Composition Roster)"
+        },
+        {
+          "documentType": "income_certificate",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Revenue & Taxation Office (Statutory Income Authority)"
+        },
+        {
+          "documentType": "tax_return",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Revenue Assessment Ledger (Audited Fiscal Income Authority)"
+        },
+        {
+          "documentType": "residence_proof",
+          "tier": "corroborating",
+          "rank": 3,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Utility & Residency Bureau (Corroborating Domicile Record)"
+        },
+        {
+          "documentType": "utility_bill",
+          "tier": "corroborating",
+          "rank": 5,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Regulated Municipal Utility Billing Statement (Corroborating Occupancy)"
+        },
+        {
+          "documentType": "application_form",
+          "tier": "declared",
+          "rank": 6,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Applicant Self-Declaration Form (Requires Authoritative Verification)"
+        }
+      ],
+      "updatedAt": "2026-10-20T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "serviceType": "housing_assistance",
+      "label": "Public Housing Assistance",
+      "entries": [
+        {
+          "documentType": "identity_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 3650,
+          "amendable": true,
+          "authorityBasis": "National Civil Identity Registry (Primary Identity & DOB Authority)"
+        },
+        {
+          "documentType": "birth_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 36500,
+          "amendable": true,
+          "authorityBasis": "Municipal Civil Vital Statistics Registry (Primary Birth & Kinship Authority)"
+        },
+        {
+          "documentType": "income_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Revenue & Taxation Office (Statutory Income Authority)"
+        },
+        {
+          "documentType": "tax_return",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Revenue Assessment Ledger (Audited Fiscal Income Authority)"
+        },
+        {
+          "documentType": "ration_card",
+          "tier": "authoritative",
+          "rank": 3,
+          "validityDays": 1095,
+          "amendable": true,
+          "authorityBasis": "Civil Supplies Directorate (Statutory Household Composition Roster)"
+        },
+        {
+          "documentType": "residence_proof",
+          "tier": "corroborating",
+          "rank": 3,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Utility & Residency Bureau (Corroborating Domicile Record)"
+        },
+        {
+          "documentType": "utility_bill",
+          "tier": "corroborating",
+          "rank": 5,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Regulated Municipal Utility Billing Statement (Corroborating Occupancy)"
+        },
+        {
+          "documentType": "application_form",
+          "tier": "declared",
+          "rank": 6,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Applicant Self-Declaration Form (Requires Authoritative Verification)"
+        }
+      ],
+      "updatedAt": "2026-10-20T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "serviceType": "social_pension",
+      "label": "Senior Social Pension",
+      "entries": [
+        {
+          "documentType": "identity_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 3650,
+          "amendable": true,
+          "authorityBasis": "National Civil Identity Registry (Primary Identity & DOB Authority)"
+        },
+        {
+          "documentType": "birth_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 36500,
+          "amendable": true,
+          "authorityBasis": "Municipal Civil Vital Statistics Registry (Primary Birth & Kinship Authority)"
+        },
+        {
+          "documentType": "income_certificate",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Revenue & Taxation Office (Statutory Income Authority)"
+        },
+        {
+          "documentType": "tax_return",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Revenue Assessment Ledger (Audited Fiscal Income Authority)"
+        },
+        {
+          "documentType": "ration_card",
+          "tier": "authoritative",
+          "rank": 3,
+          "validityDays": 1095,
+          "amendable": true,
+          "authorityBasis": "Civil Supplies Directorate (Statutory Household Composition Roster)"
+        },
+        {
+          "documentType": "residence_proof",
+          "tier": "corroborating",
+          "rank": 4,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Utility & Residency Bureau (Corroborating Domicile Record)"
+        },
+        {
+          "documentType": "utility_bill",
+          "tier": "corroborating",
+          "rank": 5,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Regulated Municipal Utility Billing Statement (Corroborating Occupancy)"
+        },
+        {
+          "documentType": "application_form",
+          "tier": "declared",
+          "rank": 6,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Applicant Self-Declaration Form (Requires Authoritative Verification)"
+        }
+      ],
+      "updatedAt": "2026-10-20T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "serviceType": "income_certificate",
+      "label": "Official Income Certificate",
+      "entries": [
+        {
+          "documentType": "identity_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 3650,
+          "amendable": true,
+          "authorityBasis": "National Civil Identity Registry (Primary Identity & DOB Authority)"
+        },
+        {
+          "documentType": "birth_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 36500,
+          "amendable": true,
+          "authorityBasis": "Municipal Civil Vital Statistics Registry (Primary Birth & Kinship Authority)"
+        },
+        {
+          "documentType": "income_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Revenue & Taxation Office (Statutory Income Authority)"
+        },
+        {
+          "documentType": "tax_return",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Revenue Assessment Ledger (Audited Fiscal Income Authority)"
+        },
+        {
+          "documentType": "ration_card",
+          "tier": "authoritative",
+          "rank": 3,
+          "validityDays": 1095,
+          "amendable": true,
+          "authorityBasis": "Civil Supplies Directorate (Statutory Household Composition Roster)"
+        },
+        {
+          "documentType": "residence_proof",
+          "tier": "corroborating",
+          "rank": 4,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Utility & Residency Bureau (Corroborating Domicile Record)"
+        },
+        {
+          "documentType": "utility_bill",
+          "tier": "corroborating",
+          "rank": 5,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Regulated Municipal Utility Billing Statement (Corroborating Occupancy)"
+        },
+        {
+          "documentType": "application_form",
+          "tier": "declared",
+          "rank": 6,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Applicant Self-Declaration Form (Requires Authoritative Verification)"
+        }
+      ],
+      "updatedAt": "2026-10-20T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    },
+    {
+      "serviceType": "disability_benefit",
+      "label": "Disability Support Grant",
+      "entries": [
+        {
+          "documentType": "identity_card",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 3650,
+          "amendable": true,
+          "authorityBasis": "National Civil Identity Registry (Primary Identity & DOB Authority)"
+        },
+        {
+          "documentType": "birth_certificate",
+          "tier": "authoritative",
+          "rank": 1,
+          "validityDays": 36500,
+          "amendable": true,
+          "authorityBasis": "Municipal Civil Vital Statistics Registry (Primary Birth & Kinship Authority)"
+        },
+        {
+          "documentType": "income_certificate",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Revenue & Taxation Office (Statutory Income Authority)"
+        },
+        {
+          "documentType": "tax_return",
+          "tier": "authoritative",
+          "rank": 2,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Revenue Assessment Ledger (Audited Fiscal Income Authority)"
+        },
+        {
+          "documentType": "ration_card",
+          "tier": "authoritative",
+          "rank": 3,
+          "validityDays": 1095,
+          "amendable": true,
+          "authorityBasis": "Civil Supplies Directorate (Statutory Household Composition Roster)"
+        },
+        {
+          "documentType": "residence_proof",
+          "tier": "corroborating",
+          "rank": 3,
+          "validityDays": 365,
+          "amendable": true,
+          "authorityBasis": "Municipal Utility & Residency Bureau (Corroborating Domicile Record)"
+        },
+        {
+          "documentType": "utility_bill",
+          "tier": "corroborating",
+          "rank": 5,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Regulated Municipal Utility Billing Statement (Corroborating Occupancy)"
+        },
+        {
+          "documentType": "application_form",
+          "tier": "declared",
+          "rank": 6,
+          "validityDays": 180,
+          "amendable": false,
+          "authorityBasis": "Applicant Self-Declaration Form (Requires Authoritative Verification)"
+        }
+      ],
+      "updatedAt": "2026-10-20T09:00:00.000Z",
+      "updatedBy": "Elena Vance"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-seed-ingest-035",
+      "timestamp": "2026-11-15T09:58:00.000Z",
+      "actorId": "usr-senior-01",
+      "actorName": "Marcus Chen",
+      "actorRole": "senior_officer",
+      "action": "DOCUMENT_EXTRACTED",
+      "entityType": "document",
+      "entityId": "doc-app-035-appform",
+      "applicationId": "app-035",
+      "caseNumber": "GG-2026-1035",
+      "details": "Extracted 19 structured facts across 5 documents for Ethan Kerr.",
+      "metadata": {
+        "documentsCount": 5
+      }
+    }
+  ],
+  "settings": {
+    "agencyName": "Department of Civic Verification & Public Benefits",
+    "jurisdiction": "Metropolitan Civic District",
+    "ocrEngine": "Structured Text + PDF Parser",
+    "nameSimilarityThreshold": 0.85,
+    "addressSimilarityThreshold": 0.72,
+    "incomeVarianceTolerancePct": 15,
+    "recordStalenessDays": 365,
+    "enableLlmExplanations": true,
+    "requireDualSignoffCritical": true,
+    "retentionDays": 2555
+  }
+}

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme inline {
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-plus-jakarta), Georgia, serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #F5F3EE;
+  --color-foreground: #161615;
+  --color-surface: #FCFBF8;
+  --color-surface-subtle: #EDEAE2;
+  --color-border: #D6D1C5;
+  --color-border-strong: #C2BCB0;
+
+  --color-navy-900: #0E2920;
+  --color-navy-800: #153B2F;
+  --color-navy-700: #1D5C4B;
+  --color-navy-100: #E4ECE8;
+
+  --color-teal-800: #154A3A;
+  --color-teal-700: #1B5E42;
+  --color-teal-100: #E5EFEA;
+
+  --color-amber-700: #9C5708;
+  --color-amber-100: #F7EFE2;
+
+  --color-crimson-700: #9E2A2B;
+  --color-crimson-100: #F9EAE8;
+}
+
+:root {
+  color-scheme: light;
+  --font-public-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-plus-jakarta: "Newsreader", Georgia, serif;
+  --font-ibm-plex-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: #F5F3EE;
+  color: #161615;
+  font-family: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial Civic Archival Overrides for React Flow */
+.react-flow__node {
+  font-family: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.react-flow__controls {
+  box-shadow: none;
+  border: 1px solid #D6D1C5;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #FCFBF8;
+  border-bottom: 1px solid #E5E0D5;
+  color: #3D3B37;
+}
+
+.react-flow__controls-button:hover {
+  background: #EDEAE2;
+}
+
+.react-flow__minimap {
+  border: 1px solid #D6D1C5;
+  border-radius: 2px;
+  background-color: #FCFBF8;
+}
+

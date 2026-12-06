@@ -1,0 +1,6 @@
+{
+  "name": "GovGraph",
+  "description": "Government Record Consistency Engine for detecting contradictions, outdated information, missing facts, and cross-document discrepancies using an evidence-based verification graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
